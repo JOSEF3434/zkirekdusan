@@ -113,8 +113,7 @@ class TodayMesbakButton extends ConsumerWidget {
             const SizedBox(height: 3),
             SizedBox(
               width: 86,
-              child: Text(
-                tr('calendar.today_mesbak', {'fallback': 'የእለቱ ስንክሳርና ምስባክ'}),
+              child: Text('የእለቱ ስንክሳርና ምስባክ',
                 style: theme.textTheme.labelSmall?.copyWith(
                   fontWeight: FontWeight.w700,
                   fontSize: 10,
